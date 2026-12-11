@@ -9,17 +9,32 @@ import { parseSalary } from "./_boss-api.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PREFS_PATH = path.resolve(__dirname, "..", "config", "candidate-preferences.json");
+const PREFS_EXAMPLE_PATH = path.resolve(__dirname, "..", "config", "candidate-preferences.example.json");
 
 /** 列表阶段通常看不到，留给初筛 */
 const WORK_SCHEDULE_TERMS = new Set(["单休", "大小周", "996"]);
+
+/** 本地配置缺失时的兜底（与 candidate-preferences.example.json 一致的通用值） */
+const DEFAULT_PREFS = {
+  hard_filter_salary_min: 20000,
+  dealbreakers: ["ios", "android", "鸿蒙", "光伏", "电梯", "单休", "大小周", "996"],
+};
 
 let cachedPrefs = null;
 
 export function loadHardFilterPrefs() {
   if (!cachedPrefs) {
-    cachedPrefs = fs.existsSync(PREFS_PATH)
-      ? JSON.parse(fs.readFileSync(PREFS_PATH, "utf-8"))
-      : {};
+    if (fs.existsSync(PREFS_PATH)) {
+      cachedPrefs = JSON.parse(fs.readFileSync(PREFS_PATH, "utf-8"));
+    } else if (fs.existsSync(PREFS_EXAMPLE_PATH)) {
+      try {
+        cachedPrefs = JSON.parse(fs.readFileSync(PREFS_EXAMPLE_PATH, "utf-8"));
+      } catch {
+        cachedPrefs = DEFAULT_PREFS;
+      }
+    } else {
+      cachedPrefs = DEFAULT_PREFS;
+    }
   }
   return cachedPrefs;
 }
