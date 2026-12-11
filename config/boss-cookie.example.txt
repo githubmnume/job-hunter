@@ -1,0 +1,3 @@
+# 这个文件通常由 `npm run boss-extract-cookie` 自动生成（覆盖写入）。
+# 内容为你在调试 Chrome 里登录 Boss 后的 cookie header（单行）。格式示例：
+wt2=REPLACE_ME; __zp_stoken__=REPLACE_ME; zp_at=REPLACE_ME

@@ -1,0 +1,61 @@
+{
+  "boss": {
+    "name": "Boss直聘",
+    "url": "https://www.zhipin.com",
+    "resume_url": "https://www.zhipin.com/web/geek/resume",
+    "search_url": "https://www.zhipin.com/web/geek/job",
+    "selectors": {
+      "basics.name": "",
+      "basics.phone": "",
+      "basics.email": "",
+      "work_experience_container": "",
+      "work_company": "",
+      "work_title": "",
+      "work_date_start": "",
+      "work_date_end": "",
+      "work_description": ""
+    }
+  },
+  "liepin": {
+    "name": "猎聘",
+    "url": "https://www.liepin.com",
+    "resume_url": "",
+    "search_url": "https://www.liepin.com/zhaopin/",
+    "selectors": {}
+  },
+  "linkedin": {
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com",
+    "resume_url": "https://www.linkedin.com/in/me/edit/",
+    "search_url": "https://www.linkedin.com/jobs/",
+    "selectors": {}
+  },
+  "lagou": {
+    "name": "拉勾",
+    "url": "https://www.lagou.com",
+    "resume_url": "",
+    "search_url": "https://www.lagou.com/jobs",
+    "selectors": {}
+  },
+  "maimai": {
+    "name": "脉脉",
+    "url": "https://maimai.cn",
+    "resume_url": "",
+    "search_url": "https://maimai.cn/web/jobs",
+    "selectors": {}
+  },
+  "zhilian": {
+    "name": "智联招聘",
+    "url": "https://www.zhaopin.com",
+    "resume_url": "",
+    "search_url": "https://sou.zhaopin.com/",
+    "selectors": {}
+  },
+  "51job": {
+    "name": "51job",
+    "url": "https://www.51job.com",
+    "resume_url": "",
+    "search_url": "https://search.51job.com/",
+    "selectors": {}
+  }
+}

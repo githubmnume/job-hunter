@@ -1,0 +1,18 @@
+{
+  "default_variant": "tech-manager",
+  "default_lang": "zh",
+  "default_template": "classic",
+  "variant_aliases": {
+    "tech-manager": ["技术经理", "研发经理", "技术负责人", "tech manager", "engineering manager", "tl", "tech lead"],
+    "architect": ["架构师", "architect", "技术专家", "java架构"],
+    "ai-engineer": ["ai工程师", "ai 工程师", "人工智能", "大模型", "ai engineer"]
+  },
+  "lang_aliases": {
+    "zh": ["中文", "中文版", "汉语", "chinese"],
+    "en": ["英文", "英文版", "english", "双语"]
+  },
+  "template_aliases": {
+    "classic": ["classic", "经典", "传统", "简洁"],
+    "modern": ["modern", "现代", "侧边栏", "双栏"]
+  }
+}

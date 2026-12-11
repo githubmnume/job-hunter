@@ -1,0 +1,5 @@
+{
+  "vaultPath": "/absolute/path/to/ResumeVault",
+  "outputDir": "./output",
+  "dbPath": "./db/jobs.sqlite"
+}

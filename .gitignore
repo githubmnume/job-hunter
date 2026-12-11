@@ -1,0 +1,37 @@
+# ── 依赖 ──────────────────────────────────────────────
+node_modules/
+
+# ── 运行产物 ──────────────────────────────────────────
+output/
+
+# ── 个人数据 / 岗位缓存（勿提交）──────────────────────
+db/job_cache.json
+db/*.sqlite
+db/resume-overlays/
+db/boss_userdata/
+db/tui-state.json
+db/scout-state.json
+db/last-list.json
+db/.rate_state.json
+db/.boss_api_raw.json
+db/.boss_search.log.jsonl
+db/answer_matrix.json
+db/my_skills.json
+db/skill_radar.json
+db/skill_trend.json
+db/value_compass.json
+db/test-*
+data/resume.json
+
+# ── 本地个人配置（仓库只放 *.example.json）────────────
+config.json
+config/variants.json
+config/candidate-preferences.json
+config/greeting-profile.json
+config/boss-cookie.txt
+
+# ── 密钥 / 浏览器 profile / 系统文件 / 备份 ──────────────
+.env
+.chrome-pdf-profile/
+.DS_Store
+*.bak

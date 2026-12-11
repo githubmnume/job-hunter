@@ -1,0 +1,39 @@
+{
+  "architect": {
+    "label_zh": "架构师",
+    "label_en": "Software Architect",
+    "include_tags": ["architect", "tech-lead"],
+    "search_keywords": ["架构师", "技术专家", "基础架构", "平台架构"],
+    "search_city": "成都",
+    "search_city_code": "101270100",
+    "search_salary_min": 35000,
+    "hard_filter_salary_min": 25000,
+    "zh": { "summary": "X 年企业软件研发经验，擅长复杂系统架构设计与技术治理。（替换为你的背景）" },
+    "en": { "summary": "X years in enterprise software, architecture design and technical governance. (replace with your background)" }
+  },
+  "ai-engineer": {
+    "label_zh": "AI 工程师",
+    "label_en": "AI Engineer",
+    "include_tags": ["ai-engineer", "ml"],
+    "search_keywords": ["AI工程师", "大模型", "机器学习", "深度学习", "人工智能"],
+    "search_city": "成都",
+    "search_city_code": "101270100",
+    "search_salary_min": 20000,
+    "hard_filter_salary_min": 20000,
+    "zh": { "summary": "X 年研发经验，具备 AI 工程化落地能力。（替换为你的背景）" },
+    "en": { "summary": "X years in engineering with AI production experience. (replace with your background)" }
+  },
+  "tech-manager": {
+    "label_zh": "技术经理",
+    "label_en": "Engineering Manager",
+    "include_tags": ["tech-lead", "management"],
+    "nest_projects": true,
+    "search_keywords": ["技术经理", "技术总监", "研发经理", "技术负责人", "Tech Lead"],
+    "search_city": "成都",
+    "search_city_code": "101270100",
+    "search_salary_min": 35000,
+    "hard_filter_salary_min": 25000,
+    "zh": { "summary": "X 年研发经验，擅长复杂业务分析、领域建模与跨部门项目推进。（替换为你的背景）" },
+    "en": { "summary": "X years leading complex business systems and cross-functional delivery. (replace with your background)" }
+  }
+}

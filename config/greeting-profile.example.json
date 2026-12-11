@@ -1,0 +1,16 @@
+{
+  "zh": {
+    "years": 5,
+    "headline": "X 年研发经验，擅长……（替换为你的背景）",
+    "strengths": ["优势一", "优势二", "优势三"],
+    "recent_focus": "近期专注方向（替换）",
+    "city_preference": "成都"
+  },
+  "en": {
+    "years": 5,
+    "headline": "X years in software, ... (replace with your background)",
+    "strengths": ["Strength 1", "Strength 2", "Strength 3"],
+    "recent_focus": "Recent focus (replace)",
+    "city_preference": "Chengdu"
+  }
+}

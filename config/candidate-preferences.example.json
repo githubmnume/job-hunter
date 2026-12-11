@@ -1,0 +1,15 @@
+{
+  "years": 5,
+  "education": "本科",
+  "location": "成都",
+  "target_roles": ["技术负责人", "研发经理", "技术经理", "Tech Lead"],
+  "salary_min": 30000,
+  "hard_filter_salary_min": 20000,
+  "accept_remote": true,
+  "preferred_cities": ["成都"],
+  "dealbreakers": ["ios", "android", "鸿蒙", "光伏", "电梯", "单休", "大小周", "996"],
+  "priority": ["成长", "平台", "高薪"],
+  "core_skills": ["java", "spring", "微服务", "架构", "管理", "mysql"],
+  "fillable_skills": ["go", "python", "react"],
+  "highlight_projects": ["示例项目 A", "示例项目 B"]
+}

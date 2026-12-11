@@ -1,0 +1,66 @@
+{
+  "name": "job-hunter",
+  "version": "1.0.0",
+  "description": "Scout — a personal job-search agent for Boss直聘: resume PDF, job search, shortlist, tailored resume, greeting drafts, application tracking, plus an LLM agent and TUI cockpit.",
+  "type": "module",
+  "license": "MIT",
+  "author": "githubmnume",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/githubmnume/job-hunter.git"
+  },
+  "keywords": [
+    "job-search",
+    "job-hunter",
+    "boss",
+    "resume",
+    "career",
+    "agent",
+    "llm",
+    "tui",
+    "cli",
+    "automation"
+  ],
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "test": "node --test scripts/_platform.test.js",
+    "export-resume": "node --experimental-strip-types scripts/export-resume.ts",
+    "render-pdf": "node --experimental-strip-types scripts/render-pdf.ts",
+    "resume": "node --experimental-strip-types scripts/resume-nl.ts",
+    "resume-pdf": "node --experimental-strip-types scripts/resume-pdf.ts",
+    "search-jobs": "node --experimental-strip-types scripts/search-jobs.ts",
+    "generate-greeting": "node --experimental-strip-types scripts/generate-greeting.ts",
+    "sync-platform": "node --experimental-strip-types scripts/sync-platform.ts",
+    "track-application": "node --experimental-strip-types scripts/track-application.ts",
+    "track": "node --experimental-strip-types scripts/track-application.ts",
+    "ui": "node --experimental-strip-types scripts/tui.ts",
+    "menu": "node --experimental-strip-types scripts/tui.ts",
+    "tools": "node --experimental-strip-types scripts/scout-tools.ts",
+    "scout": "node --experimental-strip-types scripts/scout.ts",
+    "recap": "node --experimental-strip-types scripts/recap.ts",
+    "export-job-insights": "node --experimental-strip-types scripts/export-job-insights.ts",
+    "research-companies": "node --experimental-strip-types scripts/research-companies.ts",
+    "export-kanban": "node --experimental-strip-types scripts/export-kanban.ts",
+    "shortlist": "node --experimental-strip-types scripts/shortlist.ts",
+    "greet": "node --experimental-strip-types scripts/greet.ts",
+    "customize-resume": "node --experimental-strip-types scripts/customize-resume.ts",
+    "answer-matrix": "node --experimental-strip-types scripts/answer-matrix.ts",
+    "skill-radar": "node --experimental-strip-types scripts/skill-radar.ts",
+    "skill-trend": "node --experimental-strip-types scripts/skill-trend.ts",
+    "value-compass": "node --experimental-strip-types scripts/value-compass.ts",
+    "value-match": "node --experimental-strip-types scripts/value-match.ts",
+    "boss-search": "node --experimental-strip-types scripts/boss-search.ts",
+    "boss-api-search": "node --experimental-strip-types scripts/boss-api-search.ts",
+    "boss-extract-cookie": "node --experimental-strip-types scripts/boss-extract-cookie.ts",
+    "boss-daily": "node --experimental-strip-types scripts/boss-daily.ts",
+    "clean-cache": "node --experimental-strip-types scripts/clean-cache.ts",
+    "liepin-search": "node --experimental-strip-types scripts/liepin-search.ts"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "gray-matter": "^4.0.3",
+    "playwright": "^1.61.1"
+  }
+}
